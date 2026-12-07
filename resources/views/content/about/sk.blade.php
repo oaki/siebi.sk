@@ -18,13 +18,21 @@
     </div>
 </x-section>
 
-<x-section tone="muted" title="Kde nás nájdete">
-    <div class="max-w-3xl space-y-2 text-brand-950/70">
-        <p>Sídlime na Štefánikovej 15 v Piešťanoch. Sme členom FESPA SK — Slovenského združenia sieťotlačiarov a digitálnej tlače.</p>
+<x-section tone="muted" title="Sme členom FESPA Slovensko">
+    <div class="max-w-3xl space-y-4 text-brand-950/70">
+        <p>Siebi je členom <a href="https://www.szsdt.sk/" target="_blank" rel="noopener" class="font-semibold text-brand-700 hover:text-brand-800">FESPA Slovensko</a>, slovenského zväzu sieťotlačiarov a digitálnych tlačiarov. Zväz je riadnym členom FESPA, európskej federácie sieťotlačiarskych zväzov, ktorá podľa vlastných údajov má sieť viac ako 14&nbsp;000 členov po celom svete.</p>
+        <p>Sme malá rodinná dielňa v Piešťanoch a sieťotlač je jediné, čo robíme. Cez zväz zostávame v kontakte s ostatnými tlačiarmi a s tým, čo sa v odbore deje. Zväz organizuje aj návštevy medzinárodných výstav sieťotlače a digitálnej tlače.</p>
+        <p><a href="https://www.fespa.com/sk/" target="_blank" rel="noopener" class="inline-block text-sm font-semibold text-brand-700 hover:text-brand-800">Viac o FESPA →</a></p>
     </div>
 </x-section>
 
-<x-section eyebrow="{{ __('ui.common.clients') }}" title="Komu tlačíme">
+<x-section title="Kde nás nájdete">
+    <div class="max-w-3xl space-y-2 text-brand-950/70">
+        <p>Sídlime na Štefánikovej 15 v Piešťanoch.</p>
+    </div>
+</x-section>
+
+<x-section eyebrow="{{ __('ui.common.clients') }}" tone="muted" title="Komu tlačíme">
     <div class="flex flex-wrap items-center gap-x-10 gap-y-4 text-xl font-bold tracking-tight text-brand-950/40">
         <span>Chirana Dental</span>
         <span>EKOM</span>

@@ -35,7 +35,8 @@ return [
         'legal' => 'Právne informácie',
         'privacy' => 'Ochrana osobných údajov',
         'imprint' => 'Obchodné údaje',
-        'member_of' => 'Členovia FESPA SK — Slovenské združenie sieťotlačiarov a digitálnej tlače.',
+        'member_of' => 'Člen FESPA Slovensko, slovenského zväzu sieťotlačiarov a digitálnych tlačiarov, ktorý patrí do FESPA.',
+        'fespa_url' => 'https://www.fespa.com/sk/',
     ],
     'common' => [
         'address' => 'Adresa',

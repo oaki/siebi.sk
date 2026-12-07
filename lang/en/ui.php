@@ -35,7 +35,8 @@ return [
         'legal' => 'Legal',
         'privacy' => 'Privacy Policy',
         'imprint' => 'Company Details',
-        'member_of' => 'Member of FESPA SK — the Slovak Association of Screen and Digital Printers.',
+        'member_of' => 'Member of FESPA Slovensko, the Slovak association of screen and digital printers, part of FESPA.',
+        'fespa_url' => 'https://www.fespa.com/en/',
     ],
     'common' => [
         'address' => 'Address',

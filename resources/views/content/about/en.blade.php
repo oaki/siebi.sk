@@ -18,13 +18,21 @@
     </div>
 </x-section>
 
-<x-section tone="muted" title="Where to find us">
-    <div class="max-w-3xl space-y-2 text-brand-950/70">
-        <p>We're based at Štefánikova 15 in Piešťany, Slovakia. We're a member of FESPA SK — the Slovak Association of Screen and Digital Printers.</p>
+<x-section tone="muted" title="We're a member of FESPA Slovensko">
+    <div class="max-w-3xl space-y-4 text-brand-950/70">
+        <p>Siebi is a member of <a href="https://www.szsdt.sk/" target="_blank" rel="noopener" class="font-semibold text-brand-700 hover:text-brand-800">FESPA Slovensko</a>, the Slovak association of screen and digital printers. The association is a full member of FESPA, the Federation of European Screen Printers Associations, which says its network has more than 14,000 members worldwide.</p>
+        <p>We're a small family workshop in Piešťany, and screen printing is the only thing we do. Through the association we stay in touch with other printers and with news from the trade. It also organises visits to international screen and digital printing exhibitions.</p>
+        <p><a href="https://www.fespa.com/en/" target="_blank" rel="noopener" class="inline-block text-sm font-semibold text-brand-700 hover:text-brand-800">More about FESPA →</a></p>
     </div>
 </x-section>
 
-<x-section eyebrow="{{ __('ui.common.clients') }}" title="Who we print for">
+<x-section title="Where to find us">
+    <div class="max-w-3xl space-y-2 text-brand-950/70">
+        <p>We're based at Štefánikova 15 in Piešťany, Slovakia.</p>
+    </div>
+</x-section>
+
+<x-section eyebrow="{{ __('ui.common.clients') }}" tone="muted" title="Who we print for">
     <div class="flex flex-wrap items-center gap-x-10 gap-y-4 text-xl font-bold tracking-tight text-brand-950/40">
         <span>Chirana Dental</span>
         <span>EKOM</span>

@@ -18,13 +18,21 @@
     </div>
 </x-section>
 
-<x-section tone="muted" title="Wo Sie uns finden">
-    <div class="max-w-3xl space-y-2 text-brand-950/70">
-        <p>Wir sitzen in der Štefánikova 15 in Piešťany, Slowakei. Wir sind Mitglied von FESPA SK — dem slowakischen Verband für Sieb- und Digitaldruck.</p>
+<x-section tone="muted" title="Wir sind Mitglied von FESPA Slovensko">
+    <div class="max-w-3xl space-y-4 text-brand-950/70">
+        <p>Siebi ist Mitglied von <a href="https://www.szsdt.sk/" target="_blank" rel="noopener" class="font-semibold text-brand-700 hover:text-brand-800">FESPA Slovensko</a>, dem slowakischen Verband der Sieb- und Digitaldrucker. Der Verband ist ordentliches Mitglied der FESPA, der europäischen Föderation der Siebdruckverbände, die nach eigenen Angaben ein Netzwerk von mehr als 14.000 Mitgliedern weltweit hat.</p>
+        <p>Wir sind eine kleine Familienwerkstatt in Piešťany und machen ausschließlich Siebdruck. Über den Verband bleiben wir in Kontakt mit anderen Druckern und erfahren, was sich in der Branche tut. Er organisiert auch Besuche internationaler Messen für Sieb- und Digitaldruck.</p>
+        <p><a href="https://www.fespa.com/de/" target="_blank" rel="noopener" class="inline-block text-sm font-semibold text-brand-700 hover:text-brand-800">Mehr über die FESPA →</a></p>
     </div>
 </x-section>
 
-<x-section eyebrow="{{ __('ui.common.clients') }}" title="Für wen wir drucken">
+<x-section title="Wo Sie uns finden">
+    <div class="max-w-3xl space-y-2 text-brand-950/70">
+        <p>Wir sitzen in der Štefánikova 15 in Piešťany, Slowakei.</p>
+    </div>
+</x-section>
+
+<x-section eyebrow="{{ __('ui.common.clients') }}" tone="muted" title="Für wen wir drucken">
     <div class="flex flex-wrap items-center gap-x-10 gap-y-4 text-xl font-bold tracking-tight text-brand-950/40">
         <span>Chirana Dental</span>
         <span>EKOM</span>

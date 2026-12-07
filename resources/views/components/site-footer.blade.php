@@ -26,7 +26,9 @@
                 <li><a href="{{ \App\Support\Pages::path('privacy', $locale) }}" class="hover:text-white">{{ __('ui.footer.privacy') }}</a></li>
                 <li><a href="{{ \App\Support\Pages::path('imprint', $locale) }}" class="hover:text-white">{{ __('ui.footer.imprint') }}</a></li>
             </ul>
-            <p class="mt-4 text-xs text-brand-400">{{ __('ui.footer.member_of') }}</p>
+            <p class="mt-4 text-xs text-brand-400">
+                <a href="{{ __('ui.footer.fespa_url') }}" target="_blank" rel="noopener" class="underline hover:text-white">{{ __('ui.footer.member_of') }}</a>
+            </p>
         </div>
     </div>
 

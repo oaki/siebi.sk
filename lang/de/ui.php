@@ -35,7 +35,8 @@ return [
         'legal' => 'Rechtliches',
         'privacy' => 'Datenschutz',
         'imprint' => 'Impressum',
-        'member_of' => 'Mitglied von FESPA SK — dem slowakischen Verband für Sieb- und Digitaldruck.',
+        'member_of' => 'Mitglied von FESPA Slovensko, dem slowakischen Verband der Sieb- und Digitaldrucker, der zur FESPA gehört.',
+        'fespa_url' => 'https://www.fespa.com/de/',
     ],
     'common' => [
         'address' => 'Adresse',
