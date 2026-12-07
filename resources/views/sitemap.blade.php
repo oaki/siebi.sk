@@ -4,6 +4,7 @@
 @foreach ($urls as $url)
     <url>
         <loc>{{ $url['loc'] }}</loc>
+        <lastmod>{{ $url['lastmod'] }}</lastmod>
         @foreach ($url['alternates'] as $altLocale => $altUrl)
         <xhtml:link rel="alternate" hreflang="{{ $altLocale }}" href="{{ $altUrl }}" />
         @endforeach

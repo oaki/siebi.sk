@@ -33,4 +33,13 @@ class SitemapTest extends TestCase
 
         $this->assertStringContainsString('Sitemap: https://siebi.sk/sitemap.xml', $contents);
     }
+
+    public function test_every_url_says_when_its_text_changed(): void
+    {
+        $xml = simplexml_load_string($this->get('/sitemap.xml')->getContent());
+
+        foreach ($xml->url as $url) {
+            $this->assertMatchesRegularExpression('/^\d{4}-\d{2}-\d{2}$/', (string) $url->lastmod);
+        }
+    }
 }

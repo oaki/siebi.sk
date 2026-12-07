@@ -15,6 +15,8 @@ class SitemapController extends Controller
             foreach (array_keys(config('pages')) as $key) {
                 $urls[] = [
                     'loc' => url(Pages::path($key, $locale)),
+                    // The deploy is a `git pull`, which touches only changed files, so this is the day the text changed.
+                    'lastmod' => date('Y-m-d', filemtime(resource_path("views/content/{$key}/{$locale}.blade.php"))),
                     'alternates' => collect(Pages::LOCALES)->mapWithKeys(
                         fn ($altLocale) => [$altLocale => url(Pages::path($key, $altLocale))]
                     ),
