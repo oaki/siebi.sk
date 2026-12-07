@@ -1,1 +1,1 @@
-//
+import './contact-form';
