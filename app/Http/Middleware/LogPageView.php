@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
- * Privacy-first hit counter: no cookies, no IP address, no user agent —
+ * Privacy-first hit counter: no cookies, no IP address, no user agent,
  * just a row per request (locale, page, path, day) for aggregate counts.
  */
 class LogPageView

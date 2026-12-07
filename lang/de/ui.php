@@ -25,7 +25,7 @@ return [
         'email' => 'E-Mail',
         'phone' => 'Telefon',
         'message' => 'Nachricht',
-        'message_hint' => 'Nennen Sie uns Material, ungefähre Menge und Etikettentyp bzw. ADR-Klasse, falls bekannt — das hilft uns bei einem schnelleren Angebot.',
+        'message_hint' => 'Nennen Sie uns Material, ungefähre Menge und Etikettentyp bzw. ADR-Klasse, falls bekannt. Das hilft uns bei einem schnelleren Angebot.',
         'submit' => 'Nachricht senden',
         'success' => 'Vielen Dank! Ihre Nachricht wurde gesendet, wir melden uns in Kürze.',
         'required' => 'erforderlich',

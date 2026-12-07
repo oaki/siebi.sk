@@ -24,7 +24,7 @@
 
     <link rel="icon" href="/images/siebi-logo.svg" type="image/svg+xml">
 
-    {{-- LocalBusiness structured data — helps both classic SEO and GEO/AI-answer-engine citation --}}
+    {{-- LocalBusiness structured data, helps both classic SEO and GEO/AI-answer-engine citation --}}
     @php
         $localBusinessSchema = [
             '@'.'context' => 'https://schema.org',

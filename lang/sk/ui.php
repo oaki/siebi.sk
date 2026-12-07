@@ -25,7 +25,7 @@ return [
         'email' => 'E-mail',
         'phone' => 'Telefón',
         'message' => 'Správa',
-        'message_hint' => 'Napíšte nám materiál, približné množstvo a typ nálepiek alebo triedu ADR, ak ju poznáte — pomôže nám to pripraviť rýchlejšiu ponuku.',
+        'message_hint' => 'Napíšte nám materiál, približné množstvo a typ nálepiek alebo triedu ADR, ak ju poznáte. Pomôže nám to pripraviť rýchlejšiu ponuku.',
         'submit' => 'Odoslať správu',
         'success' => 'Ďakujeme! Vaša správa bola odoslaná, ozveme sa čo najskôr.',
         'required' => 'povinné',

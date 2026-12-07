@@ -2,14 +2,14 @@
 @php use App\Support\Pages; @endphp
 
 @section('title', 'Siebdruck auf Stahl, Glas, Kunststoff & Folie | Siebi s.r.o.')
-@section('meta_description', 'Siebdruck auf ungewöhnlichen Materialien — Edelstahl, Glas, Kunststoff, Karton, selbstklebende Folie und Blech. Zweikomponentenfarben, großformatige Aufträge. Piešťany.')
+@section('meta_description', 'Siebdruck auf ungewöhnlichen Materialien: Edelstahl, Glas, Kunststoff, Karton, selbstklebende Folie und Blech. Zweikomponentenfarben, großformatige Aufträge. Piešťany.')
 
 @section('content')
 
 <x-hero
     eyebrow="Siebdruck"
     heading="Siebdruck auf Materialien, die andere ablehnen"
-    lead="Beim Siebdruck wird Farbe durch ein feines Sieb direkt auf die Materialoberfläche gedruckt — es entsteht eine Schicht, die Teil der Oberfläche ist, keine aufgeklebte Folie."
+    lead="Beim Siebdruck wird Farbe durch ein feines Sieb direkt auf die Materialoberfläche gedruckt. So entsteht eine Schicht, die Teil der Oberfläche ist, keine aufgeklebte Folie."
     ctaLabel="{{ __('ui.cta.contact_us') }}"
     ctaHref="{{ Pages::path('contact', 'de') }}"
 />
@@ -24,13 +24,13 @@
 
 <x-section tone="muted" eyebrow="Zweikomponentenfarben" title="Warum unser Druck länger hält">
     <p class="max-w-3xl text-brand-950/70">
-        Wir verwenden Zweikomponentenfarben (chemisch aushärtend). Auf Metall und Glas sind sie unvergleichlich hochwertiger und beständiger als das zuvor verwendete Tampondruckverfahren — sie schützen die Oberfläche und verlängern die Lebensdauer des Produkts. Die Farbe widersteht Benzin, Alkohol, Ölen und langfristiger Witterungseinwirkung. Bedruckte Gegenstände halten auch wiederholtes Waschen und mechanische Beanspruchung ohne Farbverlust aus.
+        Wir verwenden Zweikomponentenfarben (chemisch aushärtend). Auf Metall und Glas sind sie unvergleichlich hochwertiger und beständiger als das zuvor verwendete Tampondruckverfahren. Sie schützen die Oberfläche und verlängern die Lebensdauer des Produkts. Die Farbe widersteht Benzin, Alkohol, Ölen und langfristiger Witterungseinwirkung. Bedruckte Gegenstände halten auch wiederholtes Waschen und mechanische Beanspruchung ohne Farbverlust aus.
     </p>
 </x-section>
 
 <x-section eyebrow="Großformatiger Siebdruck" title="Gleiche Technik, größeres Format">
     <p class="max-w-3xl text-brand-950/70">
-        Große Tafeln, Schilder und Folienflächen drucken wir mit derselben Siebdrucktechnik und denselben beständigen Farben wie kleinere Aufträge — gleichbleibende Qualität unabhängig vom Format.
+        Große Tafeln, Schilder und Folienflächen drucken wir mit derselben Siebdrucktechnik und denselben beständigen Farben wie kleinere Aufträge, mit gleichbleibender Qualität unabhängig vom Format.
     </p>
 </x-section>
 

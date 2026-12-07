@@ -2,7 +2,7 @@
 @php use App\Support\Pages; @endphp
 
 @section('title', 'Contact | Siebi s.r.o.')
-@section('meta_description', 'Contact Siebi s.r.o. — screen printing and ADR labels. Štefánikova 15, Piešťany, Slovakia. info@siebi.sk, +421 905 293 566.')
+@section('meta_description', 'Contact Siebi s.r.o., screen printing and ADR labels. Štefánikova 15, Piešťany, Slovakia. info@siebi.sk, +421 905 293 566.')
 
 @section('content')
 

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @php use App\Support\Pages; @endphp
 
-@section('title', 'About Us | Siebi s.r.o. — Screen Printing, Piešťany')
+@section('title', 'About Us | Siebi s.r.o., Screen Printing, Piešťany')
 @section('meta_description', 'A craft passed from father to son. Siebi s.r.o. continues a screen-printing tradition founded in Piešťany, Slovakia in 1992.')
 
 @section('content')
@@ -13,8 +13,8 @@
 
 <x-section title="How it started">
     <div class="max-w-3xl space-y-4 text-brand-950/70">
-        <p>In 1992, Milan Binčík started screen printing on unusual materials in Piešťany, Slovakia — stainless steel, glass, plastic, cardboard, and self-adhesive foil. The workshop built a reputation for printing where standard printing failed: on metal, glass, and materials exposed to chemical and weather stress.</p>
-        <p>Today his son Pavol Binčík continues the craft under the name Siebi s.r.o. — same technique, same emphasis on durability, now with a core focus on ADR labels for the transport of dangerous goods.</p>
+        <p>In 1992, Milan Binčík started screen printing on unusual materials in Piešťany, Slovakia: stainless steel, glass, plastic, cardboard, and self-adhesive foil. The workshop built a reputation for printing where standard printing failed: on metal, glass, and materials exposed to chemical and weather stress.</p>
+        <p>Today his son Pavol Binčík continues the craft under the name Siebi s.r.o. with the same technique, same emphasis on durability, now with a core focus on ADR labels for the transport of dangerous goods.</p>
     </div>
 </x-section>
 

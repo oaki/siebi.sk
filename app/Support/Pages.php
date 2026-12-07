@@ -35,7 +35,7 @@ class Pages
         return null;
     }
 
-    /** Build the equivalent URL for the same page in a different locale — used by the language switcher. */
+    /** Build the equivalent URL for the same page in a different locale, used by the language switcher. */
     public static function switchLocale(string $currentKey, string $targetLocale): string
     {
         return static::path($currentKey, $targetLocale);

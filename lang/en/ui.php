@@ -25,9 +25,9 @@ return [
         'email' => 'Email',
         'phone' => 'Phone',
         'message' => 'Message',
-        'message_hint' => 'Tell us the material, approximate quantity, and label type or ADR class if you know it — it helps us quote faster.',
+        'message_hint' => 'Tell us the material, approximate quantity, and label type or ADR class if you know it. It helps us quote faster.',
         'submit' => 'Send message',
-        'success' => 'Thank you — your message has been sent, we\'ll get back to you shortly.',
+        'success' => 'Thank you, your message has been sent, we\'ll get back to you shortly.',
         'required' => 'required',
     ],
     'footer' => [

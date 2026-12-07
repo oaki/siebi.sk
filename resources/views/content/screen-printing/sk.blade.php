@@ -2,14 +2,14 @@
 @php use App\Support\Pages; @endphp
 
 @section('title', 'Sieťotlač na nerez, sklo, plast a fólie | Siebi s.r.o.')
-@section('meta_description', 'Sieťotlač na neobvyklé materiály — nerez, sklo, plast, kartón, samolepiace fólie a plech. Dvojzložkové farby, veľkoformátové zákazky. Piešťany.')
+@section('meta_description', 'Sieťotlač na neobvyklé materiály: nerez, sklo, plast, kartón, samolepiace fólie a plech. Dvojzložkové farby, veľkoformátové zákazky. Piešťany.')
 
 @section('content')
 
 <x-hero
     eyebrow="Sieťotlač"
     heading="Sieťotlač na materiály, ktoré si iní netrúfnu potlačiť"
-    lead="Sieťotlač je technika, pri ktorej sa farba pretláča cez jemné sito priamo na povrch materiálu — vzniká tak vrstva, ktorá je súčasťou povrchu, nie len nalepená fólia navrchu."
+    lead="Sieťotlač je technika, pri ktorej sa farba pretláča cez jemné sito priamo na povrch materiálu. Tak vzniká vrstva, ktorá je súčasťou povrchu, nie len nalepená fólia navrchu."
     ctaLabel="{{ __('ui.cta.contact_us') }}"
     ctaHref="{{ Pages::path('contact', 'sk') }}"
 />
@@ -24,13 +24,13 @@
 
 <x-section tone="muted" eyebrow="Dvojzložkové farby" title="Prečo naša tlač vydrží dlhšie">
     <p class="max-w-3xl text-brand-950/70">
-        Používame dvojzložkové (chemicky vytvrdzované) farby. Na kove a skle sú neporovnateľne kvalitnejšie a odolnejšie ako doposiaľ používaný tampoprint — chránia povrch a predlžujú životnosť výrobku. Farba odoláva benzínu, alkoholu, olejom aj dlhodobému vystaveniu poveternostným vplyvom. Potlačené predmety znášajú aj opakované umývanie a mechanické namáhanie bez straty sýtosti farby.
+        Používame dvojzložkové (chemicky vytvrdzované) farby. Na kove a skle sú neporovnateľne kvalitnejšie a odolnejšie ako doposiaľ používaný tampoprint. Chránia povrch a predlžujú životnosť výrobku. Farba odoláva benzínu, alkoholu, olejom aj dlhodobému vystaveniu poveternostným vplyvom. Potlačené predmety znášajú aj opakované umývanie a mechanické namáhanie bez straty sýtosti farby.
     </p>
 </x-section>
 
 <x-section eyebrow="Veľkoformátová sieťotlač" title="Rovnaká technika, väčší formát">
     <p class="max-w-3xl text-brand-950/70">
-        Veľké tabule, panely a fóliové plochy tlačíme rovnakou sieťotlačovou technikou a rovnako odolnými farbami ako menšie zákazky — konzistentná kvalita bez ohľadu na formát.
+        Veľké tabule, panely a fóliové plochy tlačíme rovnakou sieťotlačovou technikou a rovnako odolnými farbami ako menšie zákazky, takže kvalita je rovnaká bez ohľadu na formát.
     </p>
 </x-section>
 

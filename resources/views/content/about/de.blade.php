@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @php use App\Support\Pages; @endphp
 
-@section('title', 'Über uns | Siebi s.r.o. — Siebdruck, Piešťany')
+@section('title', 'Über uns | Siebi s.r.o., Siebdruck, Piešťany')
 @section('meta_description', 'Ein Handwerk, das vom Vater auf den Sohn übergeht. Siebi s.r.o. führt eine 1992 in Piešťany, Slowakei gegründete Siebdrucktradition fort.')
 
 @section('content')
@@ -13,8 +13,8 @@
 
 <x-section title="Wie alles begann">
     <div class="max-w-3xl space-y-4 text-brand-950/70">
-        <p>1992 begann Milan Binčík in Piešťany mit dem Siebdruck auf ungewöhnlichen Materialien — Edelstahl, Glas, Kunststoff, Karton und selbstklebende Folie. Die Werkstatt machte sich einen Namen dort, wo herkömmlicher Druck versagte: auf Metall, Glas und Materialien, die chemischer und witterungsbedingter Belastung ausgesetzt sind.</p>
-        <p>Heute führt sein Sohn Pavol Binčík das Handwerk unter dem Namen Siebi s.r.o. fort — gleiche Technik, gleiche Betonung auf Beständigkeit, mit Schwerpunkt auf ADR-Etiketten für den Gefahrguttransport.</p>
+        <p>1992 begann Milan Binčík in Piešťany mit dem Siebdruck auf ungewöhnlichen Materialien wie Edelstahl, Glas, Kunststoff, Karton und selbstklebende Folie. Die Werkstatt machte sich einen Namen dort, wo herkömmlicher Druck versagte: auf Metall, Glas und Materialien, die chemischer und witterungsbedingter Belastung ausgesetzt sind.</p>
+        <p>Heute führt sein Sohn Pavol Binčík das Handwerk unter dem Namen Siebi s.r.o. fort: gleiche Technik, gleiche Betonung auf Beständigkeit, mit Schwerpunkt auf ADR-Etiketten für den Gefahrguttransport.</p>
     </div>
 </x-section>
 

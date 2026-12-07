@@ -2,7 +2,7 @@
 @php use App\Support\Pages; @endphp
 
 @section('title', 'Kontakt | Siebi s.r.o.')
-@section('meta_description', 'Kontaktieren Sie Siebi s.r.o. — Siebdruck und ADR-Etiketten. Štefánikova 15, Piešťany, Slowakei. info@siebi.sk, +421 905 293 566.')
+@section('meta_description', 'Kontaktieren Sie Siebi s.r.o., Siebdruck und ADR-Etiketten. Štefánikova 15, Piešťany, Slowakei. info@siebi.sk, +421 905 293 566.')
 
 @section('content')
 

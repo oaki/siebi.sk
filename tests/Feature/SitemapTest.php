@@ -27,7 +27,7 @@ class SitemapTest extends TestCase
     public function test_robots_txt_points_to_the_sitemap(): void
     {
         // public/robots.txt is served as a static file by the real web
-        // server, not through Laravel's router — so this checks the file
+        // server, not through Laravel's router, so this checks the file
         // on disk rather than making an HTTP request.
         $contents = file_get_contents(public_path('robots.txt'));
 

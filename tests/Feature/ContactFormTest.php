@@ -71,7 +71,7 @@ class ContactFormTest extends TestCase
             'message' => 'spam',
         ]);
 
-        // Bots get the same "success" response as real visitors — no signal
+        // Bots get the same "success" response as real visitors, no signal
         // that they were caught.
         $response->assertRedirect('/sk/kontakt');
         $response->assertSessionHas('contact_sent', true);

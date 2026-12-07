@@ -14,7 +14,7 @@ class PagesTest extends TestCase
     public static function pageProvider(): array
     {
         // Data providers run before the Laravel app is bootstrapped, so
-        // config()/the container aren't available — read the plain array
+        // config()/the container aren't available, read the plain array
         // straight from the config file instead.
         $pages = require __DIR__.'/../../config/pages.php';
 
@@ -46,6 +46,13 @@ class PagesTest extends TestCase
         foreach (Pages::LOCALES as $altLocale) {
             $response->assertSee('hreflang="'.$altLocale.'"', escape: false);
         }
+    }
+
+    /** The owner's rule: a long dash reads as written by AI. */
+    #[DataProvider('pageProvider')]
+    public function test_no_page_carries_a_long_dash(string $locale, string $key): void
+    {
+        $this->assertDoesNotMatchRegularExpression('/\x{2014}| \x{2013} |&[mn]dash;/u', $this->get(Pages::path($key, $locale))->getContent());
     }
 
     public function test_root_redirects_to_slovak_home(): void

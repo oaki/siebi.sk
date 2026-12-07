@@ -21,7 +21,7 @@ class ContactSubmitted extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: '[siebi.sk] Nová správa z kontaktného formulára — '.$this->data['name'],
+            subject: '[siebi.sk] Nová správa z kontaktného formulára: '.$this->data['name'],
             replyTo: [$this->data['email']],
             bcc: array_filter([config('mail.contact_bcc')]),
         );
