@@ -25,7 +25,7 @@
         <p>Sie haben das Recht, Auskunft über Ihre personenbezogenen Daten zu verlangen sowie deren Berichtigung oder Löschung zu beantragen. Kontaktieren Sie uns unter <a href="mailto:info@siebi.sk" class="text-brand-700 hover:text-brand-800">info@siebi.sk</a>.</p>
 
         <h2 class="mt-8 text-lg font-semibold text-brand-950">Cookies</h2>
-        <p>Diese Website verwendet keine Tracking- oder Werbe-Cookies. Wir erfassen Besuche anonym serverseitig, ohne IP-Adresse oder sonstige Browser-Kennung zu speichern.</p>
+        <p>Diese Website verwendet keine Tracking- oder Werbe-Cookies. Wir erfassen Besuche anonym auf unserem eigenen Server und speichern Ihre IP-Adresse nicht. Dafür betreiben wir dort auch Umami, das keine Cookies setzt. Es erfasst, welche Seite Sie besuchen, von welcher Seite Sie kommen, welchen Browser- und Gerätetyp Sie nutzen und in welchem Land Sie sich befinden.</p>
     </div>
 </x-section>
 

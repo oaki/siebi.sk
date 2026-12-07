@@ -25,7 +25,7 @@
         <p>You may request access to, correction of, or deletion of your personal data. Contact us at <a href="mailto:info@siebi.sk" class="text-brand-700 hover:text-brand-800">info@siebi.sk</a>.</p>
 
         <h2 class="mt-8 text-lg font-semibold text-brand-950">Cookies</h2>
-        <p>This site does not use tracking or advertising cookies. We measure visits anonymously on the server side, without storing an IP address or any browser identifier.</p>
+        <p>This site does not use tracking or advertising cookies. We count visits anonymously on our own server and do not store your IP address. For this we also run Umami there, which sets no cookies. It records which page you visit, which site you came from, what type of browser and device you use, and which country you are in.</p>
     </div>
 </x-section>
 

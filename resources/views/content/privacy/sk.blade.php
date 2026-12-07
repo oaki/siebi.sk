@@ -25,7 +25,7 @@
         <p>Máte právo požiadať o prístup k svojim osobným údajom, ich opravu alebo výmaz. Kontaktujte nás na <a href="mailto:info@siebi.sk" class="text-brand-700 hover:text-brand-800">info@siebi.sk</a>.</p>
 
         <h2 class="mt-8 text-lg font-semibold text-brand-950">Súbory cookie</h2>
-        <p>Stránka nepoužíva cookies na sledovanie návštevníkov ani reklamné cookies. Návštevnosť meriame anonymne na strane servera, bez ukladania IP adresy alebo iného identifikátora do prehliadača.</p>
+        <p>Stránka nepoužíva cookies na sledovanie návštevníkov ani reklamné cookies. Návštevnosť meriame anonymne na vlastnom serveri a IP adresu neukladáme. Používame na to aj nástroj Umami, ktorý neukladá cookies. Zaznamená, ktorú stránku ste navštívili, odkiaľ ste prišli, typ prehliadača a zariadenia a krajinu.</p>
     </div>
 </x-section>
 

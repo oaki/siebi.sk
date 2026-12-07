@@ -50,6 +50,8 @@
     </script>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+
+    <script defer src="https://analytics.saniolabs.com/script.js" data-website-id="5f71bffa-6011-42c5-a66f-d06979cc4b0f" data-domains="siebi.sk,www.siebi.sk"></script>
 </head>
 <body class="flex min-h-screen flex-col bg-white text-brand-950">
     <x-site-header :locale="$locale" :page-key="$pageKey" />
