@@ -1,7 +1,7 @@
 {{--
     One form field the way every form here has it: label above, hint, error tied to the control.
     The error texts travel to the browser in data attributes, so server and script say the same.
-    Rules: ~/centrala/formulare/SKILL.md
+    The rules for every form: the owner's skill "formulare".
 --}}
 @props(['name', 'label', 'hint' => null, 'type' => 'text', 'optional' => false, 'format' => null])
 
