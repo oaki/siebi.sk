@@ -5,6 +5,10 @@
         <div>
             <img src="/images/siebi-logo.svg" alt="Siebi" class="h-7 w-auto brightness-0 invert">
             <p class="mt-3 text-sm text-brand-300">{{ __('ui.meta.tagline') }}</p>
+            <p class="mt-4 text-xs text-brand-400">
+                {!! __('ui.footer.neighbour', ['link' => '<a href="https://donatio.sk/" target="_blank" rel="noopener" class="underline hover:text-white">DoNaTio</a>']) !!}
+                {!! __('ui.footer.made_by', ['link' => '<a href="https://www.bincik.sk/" target="_blank" rel="noopener" class="underline hover:text-white">Pavol Binčík</a>']) !!}
+            </p>
         </div>
 
         <div class="text-sm">

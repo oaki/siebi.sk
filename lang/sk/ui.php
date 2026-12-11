@@ -72,6 +72,8 @@ return [
         'imprint' => 'Obchodné údaje',
         'member_of' => 'Člen FESPA Slovensko, slovenského zväzu sieťotlačiarov a digitálnych tlačiarov, ktorý patrí do FESPA.',
         'fespa_url' => 'https://www.fespa.com/sk/',
+        'neighbour' => 'Na tejto adrese sídli aj :link, AI agenti pre firmy.',
+        'made_by' => 'Web vytvoril :link.',
     ],
     'common' => [
         'address' => 'Adresa',

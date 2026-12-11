@@ -72,6 +72,8 @@ return [
         'imprint' => 'Company Details',
         'member_of' => 'Member of FESPA Slovensko, the Slovak association of screen and digital printers, part of FESPA.',
         'fespa_url' => 'https://www.fespa.com/en/',
+        'neighbour' => 'Also at this address: :link, AI agents for companies.',
+        'made_by' => 'Website made by :link.',
     ],
     'common' => [
         'address' => 'Address',

@@ -39,6 +39,15 @@ class PagesTest extends TestCase
     }
 
     #[DataProvider('pageProvider')]
+    public function test_every_page_links_to_donatio_and_bincik_in_the_footer(string $locale, string $key): void
+    {
+        $response = $this->get(Pages::path($key, $locale));
+
+        $response->assertSee('href="https://donatio.sk/"', escape: false);
+        $response->assertSee('href="https://www.bincik.sk/"', escape: false);
+    }
+
+    #[DataProvider('pageProvider')]
     public function test_every_page_has_hreflang_alternates_for_all_locales(string $locale, string $key): void
     {
         $response = $this->get(Pages::path($key, $locale));

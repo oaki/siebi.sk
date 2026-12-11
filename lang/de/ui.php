@@ -72,6 +72,8 @@ return [
         'imprint' => 'Impressum',
         'member_of' => 'Mitglied von FESPA Slovensko, dem slowakischen Verband der Sieb- und Digitaldrucker, der zur FESPA gehört.',
         'fespa_url' => 'https://www.fespa.com/de/',
+        'neighbour' => 'Ebenfalls an dieser Adresse: :link, KI-Agenten für Unternehmen.',
+        'made_by' => 'Website erstellt von :link.',
     ],
     'common' => [
         'address' => 'Adresse',
